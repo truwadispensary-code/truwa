@@ -1,0 +1,3 @@
+Noto Naskh Arabic (Arabic-script subset), by Google, SIL Open Font License 1.1.
+https://fonts.google.com/noto/specimen/Noto+Naskh+Arabic
+Bundled so that Sindhi labels display correctly even with no signal.
